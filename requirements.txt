@@ -1,0 +1,3 @@
+# Core application uses Python standard library only.
+# Tkinter must be installed through your operating system package manager.
+# Optional integrations: SearchSploit and Ollama are separate system applications.

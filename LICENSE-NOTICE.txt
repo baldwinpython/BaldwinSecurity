@@ -1,0 +1,5 @@
+No open-source license is included with this distribution.
+
+Unless the repository owner adds a separate license, all rights are reserved by the copyright holder. Viewing or downloading this repository does not grant permission to redistribute, modify, sublicense, or use the software beyond rights granted by applicable law.
+
+The maintainer should choose and add an appropriate license before describing this project as open source.

@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+*.log
+reports/
+Reports/
+output/
+*.zip
+*.zip.sha256
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
